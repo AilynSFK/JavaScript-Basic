@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optional Chaining</title>
+</head>
+<body>
+    <script>
+    
+    const person = {
+        address: {
+            country : "Netherland"
+        }
+    };
+
+    let country = person?.address?.country;
+
+    //if(person.address !== undefined && person.address !== null){
+        //country = person.address.country;
+   // }
+
+    document.writeln(`INI LANGKAH`);
+
+    document.writeln(`<p>${country}</p>`);
+
+    document.writeln(`SUKSES`)
+
+    //pengecekan menggunakan optional chaining
+
+
+    </script>
+</body>
+</html>
+
+<!--optional chaining operator (?) merupakan operator yg d gunakan untk mengamankan ketika kita ingin mengakses property sebuah object dari data nullish
+jk kita mencoba mengakses property dari sebuah object dari data nullish tnp menggunakan optional chaining operator mk akan ter jd error-->

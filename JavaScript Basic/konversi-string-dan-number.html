@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konversi String Dan Number</title>
+</head>
+<body>
+    <script>           //konversi
+        const value1 = parseInt("1");   //jk string d tambah number maka hasilnya string
+        const value2 = 1;
+        const sum = value1 + value2;
+
+        document.writeln(`<p>${sum}</p>`);
+
+//koversi string ke number
+        document.writeln(`<p>${parseInt("1.1")}</p>`);   //hasilny jd bilangan bulat, jd pecahan d belakang ny akan d hiraukan           
+        document.writeln(`<p>${parseFloat("1.1")}</p>`);  //hasilny d ubah jd pecahaan jd bilangan d belkangnya tetap d anggap
+        document.writeln(`<p>${Number("1.1")}</p>`);    //hasilny flexible jk bilangan nya intejer maka hasilnya jd intejer jk floting point maka hasilnya jg floatingpoint
+
+//konversi number ke string dll
+        const a = 1;
+        const b = 1;
+        const total = a.toString() + b.toString();
+        document.writeln(`<p>${total}</p>`);
+
+
+        document.writeln(`<p>${parseInt("salah")}</P>`);
+        document.writeln(`<p>${parseFloat("1.1text")}</P>`);
+         
+       // number() tdk akan mentolelir kesalahan pd data     
+        document.writeln(`<p>${Number("1.1ups")}</P>`);
+        document.writeln(`<p>${Number("1x")}</P>`);
+        document.writeln(`<p>${Number("bukan number")}</P>`);
+            
+      // operasi pada NaN
+        const first = Number("salah");
+        const totalNumber = first + 100;
+        document.writeln(`<p>${totalNumber}</p>`);
+
+      // pengecekan isNaN
+      document.writeln(`<p>${isNaN(first)}</p>`);
+      document.writeln(`<p>${isNaN(100)}</p>`);
+
+    </script>
+</body>
+</html>
+
+<!--melakukan konversi string dan number :
+parselnt(string) konversi dari string ke number(bilangan bulat)
+parseFloat(string) konversi dari sring ke number(bilangan pecahan)
+Number(string) konversi dari string ke number(bilangan bulat atau pecahan)
+number.toString() konversi dari number ke string-->
+
+<!--jika data string yg kita coba lakukan konversi bukanlah data valid, maka konversi dari data tersebut adalah NaN(Not A Number)-->

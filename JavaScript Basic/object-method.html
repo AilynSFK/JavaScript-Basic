@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Method</title>
+</head>
+<body>
+    <script>
+        //membuat object dngn method
+        function sayHello(name){
+            alert(`Hello ${name}`);
+        }
+
+        const person = {
+            nama: "Ailyn",
+                sayHello: sayHello
+        };
+
+        person.sayHello("Ailyn");
+
+        //menambah method k object
+        const person2 = {
+            name: "Allen"
+        };
+
+        person2.sayHello = function (name) {
+            alert(`Hello ${name}`);
+        };
+
+        person2.sayHello("Allen");
+    </script>
+</body>
+</html>
+
+<!--function merupakan dari salah satu tipe data, jd fuction pun sebenarnya bs d tambahkan sebagai property objcet
+cr membuatnya pun sm dngn function sebagai value function d object kdng d sebut sebagai object method-->

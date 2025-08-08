@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Template</title>
+</head>
+<body>
+    <script>
+
+        const name = "Ailyn Shaffa Khalissa";
+        const firstName = "Ailyn";
+        const middleName = "Shaffa";
+        const lastName = "Khalissa";  //mengambil variable dianjurkan pakai yg ini
+        const template = `name : ${firstName} ${middleName} ${lastName}`; //menggunakan template literal
+
+        console.info(template);
+
+                                      //const dan console.info template wajib sm
+
+        const nilai = 90;
+        const template2 = `Name : ${name}, Lulus : ${nilai > 70}`; //expression
+
+        console.info(template2); //klo template ny lebih dari 1 nama ny wajib beda
+
+
+
+        let multilineString = `      
+        My name is ailyn louise willem     
+        Hello World
+        not laugh
+        test haha
+        `;                //multiline string hny suport backtick
+
+        document.writeln("<pre>");
+        document.writeln(multilineString);
+        document.writeln("</pre>");
+
+    </script>
+</body>
+</html>
+
+<!--string template membuat kita bisa mensubtitusi data dari luar string ke dalam string seperti mengambil data variable, atau bahkann melakukan operasi matematika,
+untk menggukanakan string harus gunakan `(backtick) '(petiksatu) "(petik2)-->

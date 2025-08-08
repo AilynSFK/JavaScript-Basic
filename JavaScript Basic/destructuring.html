@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring</title>
+</head>
+<body>
+    <script>
+        //destructuring array
+        {//scope terpisah
+            const names= ["Lui", "John", "Mary", "David", "Frank"];
+
+        let [firstName, middleName, lastName, ...others] = names;
+
+        console.info(firstName);
+        console.info(middleName);
+        console.info(lastName);
+        console.info(others);
+        }
+
+        //mengambil data d object
+        { //scope terpisah
+          const person = {
+            firstName: "Al",
+            lastName: "joe",
+            address: {
+                street: "jalan belum ada",
+                city: "jakarta",
+                country: "indonesia"
+            },
+            hobby: "Game",
+            channel: "MrBeast"
+        };
+
+
+        let {firstName, lastName, address: {city, street, country}, ...others} = person; //destructuring nested object
+            console.info(firstName);
+            console.info(lastName);
+            console.info(city);
+            console.info(country);
+            console.info(others);
+      
+        }
+
+        //destructuring d function parameter 
+        {
+           function sum (array) {
+            return array[0] + array[1];
+           }
+
+           console.info(sum([10, 10]));
+           console.info(sum([10, 10]));
+
+        }
+
+        //defaulth value destructuring array
+        const names = ["ailyn", "willem"];
+        const [firstName, middleName, lastName = "Smith"] = names;
+
+        console.info(firstName);
+        console.info(middleName);
+        console.info(lastName);
+
+        //default value destructuring object
+        {
+        const person = {
+            firstName: "ailyn",
+            lastName: "joe"
+        };
+
+        const {firstName, middleName = "smith", lastName} = person;
+        console.info(firstName);
+        console.info(middleName);
+        console.info(lastName);
+        }
+
+        //menggunakan nama variable lain
+        {
+            const person = {
+            firstName: "ailyn",
+            lastName: "Jean"
+        };
+
+        const {firstName: namaDepan,
+            middleName: namaTengah = "smith",
+            lastName: namaBelakang} = person;
+        console.info(namaDepan);
+        console.info(namaTengah);
+        console.info(namaBelakang);
+        }
+    </script>
+</body>
+</html>
+
+<!--destructuring adalh fitur yg bs d gunakan untk membongkar value2 d array atau object k dlm variable2.
+destructuring tdk hny bs d lakukan d variable tp jg bs d function parameter hal ini membuat kita mdh ketika inggin mengambi; nested data dalam array atau object dalam function.
+kt bs menambah default value jd misal kita melakukn destructuring trhdp array lalu tdk ada datanya maka pake array, sm seperti object jg-->

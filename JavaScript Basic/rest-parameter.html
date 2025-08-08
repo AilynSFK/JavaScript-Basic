@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Parameter</title>
+</head>
+<body>
+    <script>
+
+        //rest parameter
+        function sum(name, ...data) { //untk mengirim data bebas cnthny pakai array
+            let total = 0;
+            for (const item of data) {
+                total += item;
+            }
+            console.info(`<p>Total ${name} is ${total}</p>`);
+        }
+
+        sum("Orance", 2, 3, 4, 6, 7, 8); //rest parameter
+        sum("Apple", 5, 5, 6, 7, 5, 6);
+        sum("Banana", 9, 5, 2, 3, 4, 10);
+
+        //spread syntax
+        const value = [10,10,10,10,10];
+        sum("Test", value);
+
+    </script>
+</body>
+</html>
+
+<!-- rest parameter adlh fitur dimana kt mengirim data sebnyak2 ny pd satu parameter dn scra otomatis akan d konversi menjadi array
+ untk membuat rest parameter ada ketentuanny, rest para meter hny boleh ada satu di function tdk boleh lebih dr 1, dia cuma boleh ada d posisi plng akhir, tdk boleh d dpn atau d tengah
+ kecualli mmng cm ada 1 parameter -->
+
+ <!--kdng kt terlanjur punya data array tp untungny kt juga bisa mengirim array ke rest parameter
+ kt bs gunakan (titik tiga kali) d ukuti dngn array ny ketika memangil function fitur ini namya spread syntax-->
+
+ 

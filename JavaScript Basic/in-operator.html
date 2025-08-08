@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Operator</title>
+</head>
+<body>
+    <script>
+        const person = {
+            firstName: "ailyn",  //jk firstName nilai ny true d ganti jd fullName nilai ny jd false
+            lastName: "willem"
+        };
+
+        if ("firstName" in person){
+            alert(`Hello ${person.firstName}`);
+        } else {
+            elert("Hello");
+        }
+
+        // in operator undefined/null property
+        const student = {
+            firstName: "ailyn",
+            middleName: undefined,
+            lastName: "willem"
+        }
+
+        if("middleName" in student){
+             alert(`Hello ${student.middleName}`);
+        } else {
+             alert("Hello Student");
+        }
+
+        // ver array
+        const names = [null, "ailyn", null]; //g peduli mau ada atau engga value ny, selama index ada maka dia d anggap true
+        const result = 0 in names;
+        document.writeln(`<p>${result}</p>`)
+    </script>
+</body>
+</html>
+
+<!--in operator hny akan mengecek apkh sebuah property atau index ada atau tdk
+jd walopun nilai property atau indexnya undefined atau null, maka tetap akan d anggap ada-->

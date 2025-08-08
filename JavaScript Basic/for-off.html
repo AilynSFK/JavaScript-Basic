@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Off</title>
+</head>
+<body>
+    <script>
+        //for of
+
+    const names = ["Ailyn", "Van", "Willem"];
+    for(const name of names) {
+        document.writeln(`<p>${name}</p>`);
+    }
+
+    const fullName = "Ailyn Van Willem";
+    for(const character of fullName) {
+        document.writeln(`<p>${character}</p>`);
+    }
+    </script>
+</body>
+</html>
+
+<!--for of d gunakan untk melakukan iterasi terhadap isi value dari iterable object seperti array, string dn lain2
+for of tdk bisa d gunakan  untk melakukan iterasi data object karena object bknlah iterable-->

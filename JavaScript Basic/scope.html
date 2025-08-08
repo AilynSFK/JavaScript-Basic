@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope</title>
+</head>
+<body>
+    <script>
+        //global scope
+        let counter = 0;
+
+        //global scope
+        function hitMe(){
+            //local scope ini bs akses global scope d atas
+            counter++; 
+        }
+
+        //global scope
+        function other() {
+            //local scope other
+        }
+
+        hitMe();
+        hitMe();
+
+        console.info(counter);
+
+       /////local scope = error
+        function first() {
+            //local scope first
+            let firstVariable = "First";
+        }
+
+        function second() {
+            //local scope second
+            let secondVariable = "Second";
+        }
+
+        first();
+        second();
+
+        //global scope
+        console.info(firstVariable);
+        console.info(secondVariable);
+
+        //nested function scope
+        function first() {
+            let firstVariable = "first"; //lokal ini atas bs d akses lokal d bawah
+
+            function second() {
+                console.info(firstVariable); //lokal ini tdk bs d akses lokal atas
+            }
+
+            function2 (); {
+                //local scope second
+                let secondVariable = "second";
+                //console.info(firstVariable); //error
+            }
+
+        }
+
+    </script>
+</body>
+</html>
+
+<!--scope merupakn area akses sebuah data ada 2 jenis scope, global scope dn local scope
+setiap kita membuat function mk kt akan membuat scope untk function tersebut, data d global scope bisa diakses dr local scope, namun data d local scope hnya bs d akses d local
+scope trsbt atau d scope local d bawahnya(dlm kasus function dlm function)-->

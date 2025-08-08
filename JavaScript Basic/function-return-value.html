@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Return Value</title>
+</head>
+<body>
+    <script>
+        // membuat function dngn parameter dn return value
+        function sayHello(firstName, lastName) {
+            const say = `Hello ${firstName} ${lastName}`;
+            return say;
+        }
+
+        // memangil function dn menangkap return value ny
+        const result = sayHello("Ailyn", "Willem");
+        document.writeln(`<p>${result}</p>`);
+
+    //function return value lebih dr 1
+    function getFinalScore(value) {
+         if (value > 90) {
+            return "A";
+        } else if (value > 80) {
+            return "B";
+        } else if (value > 70) {
+            return "C";
+        } else if (value > 60) {
+            return "D";
+        } else {
+            return "E";
+        }
+    }  
+    
+    const finalValue = getFinalScore(76); //getFinalValue d ganti jf getFinalScore
+    document.writeln(`<p>${finalValue}</p>`);
+
+    //menghentikan eksekusi dngn return
+    function isContains(array, searchValue) {
+        for (const element of array) {
+            console.info(`Iterasi Element ${element}`);
+            if (element === searchValue) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    const array =[1,32,4324,3,43,53,53,43,43,535,35,5];
+    const search = 10;
+    const found = isContains(array, search);
+    document.writeln(`<p>${found}</p>`)
+
+    </script>
+</body>
+</html>
+
+<!--scra default function itu tdk menghasilkan value apapun, jk kt inggin kt bs membuat sebuah function
+mengembalikan value. agr function bs mg hasilkan value kt bs menggunakan kata kunci return d dlm function ny.
+d dalam blok function untk menghasilkan nilai kt harus pakai kata kunci return lalu d ikuti data yg d hasilkan.
+function hny bisa mengembalikan 1 data, jk kita ingin mengembalikan 1 data, jk kt ingin mengembalikan beberapa data sekaligus kita bs menggunakan array sebgai return value ny.
+kt bisa menggnkan return untk menghentikan eksekusi sebuah function-->

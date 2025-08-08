@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Sebagai Value</title>
+</head>
+<body>
+    <script>
+        //function d variable
+        function sayHello(name) {
+            document.writeln(`<p>Hello ${name}</p>`);
+        }
+
+        sayHello("Ailyn");
+
+        const say = sayHello;
+
+        say("fell");
+
+        //function d parameter
+
+        function giveMeName(callback) {
+            callback("Ailyn");
+        }
+
+        giveMeName(sayHello);
+        giveMeName(say);
+
+    </script>
+</body>
+</html>
+
+<!--function bs jg d gunakan sebagai value artny bisa d simpan d variable, bs jg
+d kirim melalui parameter ke function lainny-->

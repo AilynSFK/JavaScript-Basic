@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Expression</title>
+</head>
+<body>
+    <script>
+        // switch statement
+        const nilai = "A";
+        
+        switch (nilai) {
+            case "A":
+                document.writeln("<p>Wow anda lulus dengan baik!</p>");
+                break;
+            case "B":     //case itu seperti if 
+            case "C":    
+                document.writeln("<p>Anda Lulus</p>");
+                break;
+            case "D":
+                document.writeln("<p>Anda tidak lulus</p>");
+                break;  
+            default:      //default seperti else
+                document.writeln("<p>Mungkin anda salah jurusan</p>");
+        }
+
+//comparasi if sm switch bebas mau yg mana
+
+        if (nilai === "A") {
+            document.writeln("<p>Wow anda lulus dengan baik!</p>");
+        } else if (nilai === "B" || nilai === "C") {
+            document.writeln("<p>Anda Lulus</p>");
+        } else if (nilai === "D") {
+            document.writeln("<p>Anda Tidak Lulus</p>");
+        } else {
+            document.writeln("<p>Mungkin anda salah jurusan</p>");
+        }
+    </script>
+</body>
+</html>
+
+<!--switch adlh statement percabangan yg sm dngn if, namun lebih sederhana cr pembuatannya kondisi d switch statement hnya untk perbandinggan == -->

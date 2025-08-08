@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kata Kunci This</title>
+</head>
+<body>
+    <script>
+        // this d global scope
+        console.info(this);
+
+        //this d function
+        function sample() {
+            console.info(this);
+
+            function inner(){
+                console.info(this);
+            }
+
+            inner();
+        }
+        
+
+    </script>
+</body>
+</html>
+
+<!--kata kunci this adlh refrerensi object milik siapa, tiap lokasi kata kunci this bs berbeda2 refrensi pemiliknya
+dlm object method this referensi k object function lainya,
+d global scope this referensi k global object
+dlm function this referensi ke global object
+d function d strict mode adalah undifined
+dlm event this referensi k element yg menerima event-->

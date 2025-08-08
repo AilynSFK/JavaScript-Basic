@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For In</title>
+</head>
+<body>
+    <script>
+        //for in
+        const person = {
+            firstName: "Ailyn", //d sisni yg d ambil nama property bkn valueny
+            middleName: "Van",
+            lastName: "willem"
+        };
+
+        for(const property in person) {
+            document.writeln(`<p>${property} : ${person[property]}</p>`); //bs jg menyebut value sekali gus
+        }
+
+        //for in array
+        const names = ["Ailyn", "Van", "Willem"];
+        for(const index in names){
+            document.writeln(`<p>${index} : ${names[index]}</p>`);
+        }
+    </script>
+</body>
+</html>
+
+<!--for in merupakan for yg d gunakan untk itergrasi data property d object atau index d array
+walopn for in bs d pake untk array namun tdk rekomen untk array krna biasany kt jarang buth data index untk array-->

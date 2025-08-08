@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursive Function</title>
+</head>
+<body>
+    <script>
+        //factorial loop
+        function factorial(value) {
+            let result = 1;
+            for (let i = 1; i <= value; i++) {
+                result *= i;
+            }
+            return result;
+        }
+
+        console.info(factorial(5));
+        console.info(1 * 2 * 3 * 4 * 5 * 6 * 7);
+
+        //factorial recursive
+        function factorialRecursive(value) {
+            if(value === 5) {
+                return 5;
+        } else {
+            return value * factorialRecursive(value - 5);
+        }
+    }
+
+    console.info(factorialRecursive(10));
+
+    factorialRecursive(5);
+    // 5 * factorialRecursive(4)
+    // 5 * 4 * factorialRecursive(3)
+    // 5 * 4 * 3 * factorialRecursive(2)
+    // 5 * 4 * 3 * 2 * factorialRecursive(1)
+    // 5 * 4 * 3 * 2 * 1
+    
+    </script>
+</body>
+</html>
+
+<!--recursive function adlh kemampuan function memangil function diriny sendiri
+kadang memang ada bnyk problem, yg lebih mdh d selesaikan menggunakn recursive function seperti contohhy kasus factorial-->

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator Logika D Non Boolean</title>
+</head>
+<body>
+    <script>
+
+        //operator OR (||)
+        console.info("Hello" || "");
+        console.info("" || []);
+        console.info("0" || "NOL");
+        console.info(0 || "NOL");
+        console.info(null || "NULL");
+        console.info(undefined || "UNDEFINED");
+        console.info(0 || "False");
+
+        const person = {     //cnth kpn pengunnaanny
+            firstName: "John",
+            lastName: "Doe"
+        };
+
+        const name = person.firstName || person.lastName;
+        console.info(name);
+
+        //operator AND (&&)
+        console.info("Hello" && '');
+        console.info("" && []);
+        console.info("0" && "NOL");
+        console.info(0 && "NOL");
+        console.info(null && "NULL");
+        console.info(undefined && "UNDEFINED");
+        console.info("undefined" && "null");
+        
+
+    </script>
+</body>
+</html>
+
+<!--d js kt bisa menggukan operator logika AND dan OR untk tipe data non boolean-->
+
+<!--Operator OR (||) d non boolean :
+operator OR (||) akan membaca dr kiri ke kanan
+operator ini mengambil nilai pertma yg truthy
+jk tdk ad satupun yg bernilai truthy mk yg terakhir yg akan d ambil-->
+
+<!--Operator AND (&&) d non boolean
+operator ini d baca dari kiri ke knan operator ini ambil nilai pertama falsy jk tdk ada satu pun yg bernilai falsy mk terakhir yg akan d ambil-->

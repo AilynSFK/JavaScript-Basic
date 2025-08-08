@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ternary Operator</title>
+</head>
+<body>
+    <script>
+
+        //tanpa ternary operator
+        const nilai = 80;
+        let ucapan;
+
+        if (nilai >= 75){
+            ucapan = "Selamat anda lulus";
+        } else {
+            ucapan = "silahkan coba lagi";
+        }
+
+        document.writeln(`<p>${ucapan}</p>`); 
+
+        //dngn ternary operator lebih simpel
+        const nilai2 = 70;
+        const ucapan2 = nilai2 >= 75 ? "selamat anda lulus" : "silahkan coba lagi";
+
+        document.writeln(`<p>${ucapan2}</p>`);
+
+    </script>
+</body>
+</html>
+
+<!--ternary operator adlh operator sederhana dari if statement, ternary operator terdiri dari kondisi yg di evaluasi
+jk menghasilkan true maka nilai pertama d ambil, jk false, maka nilai kedua d ambil-->

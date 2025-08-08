@@ -1,0 +1,1 @@
+document. writeln("Hello, World!"); // //setiap menulis text d js selalu pakai. document.writeln("");

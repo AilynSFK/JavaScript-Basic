@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator Logika</title>
+</head>
+<body>
+    <script>
+        const nilaiUjian = 90;
+        const nilaiAbsensi = 90;
+
+        const lulusUjian = nilaiUjian > 75; //seperti min nilai
+        document.writeln(lulusUjian);
+        const luluAbsensi = nilaiAbsensi > 75;
+        document.writeln(luluAbsensi);
+
+        const lulus = lulusUjian && luluAbsensi;
+        document.writeln("<p>" + lulus + "</p>")
+    </script>
+</body>
+</html>
+
+<!--operator logika semuanya d gunakan untk operasi tipe data boolean
+&& Dan
+|| atau
+! kebalikan
+-->
+
+<!--operator &&
+true && true true
+true && false false
+false && true false
+false && false false-->
+
+<!--operator ||
+true || true true
+true || false true <!-jika salah satu ada yg true maka hasil nya true->
+false || true true
+false || false false-->
+
+<!--operator !
+! true false            <!-jika nilai 2 true hasilnya false, klo sebaliknya nilainya true->
+! false true-->

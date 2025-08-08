@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Generator</title>
+</head>
+<body>
+    <script>
+        function* createName() {
+            yield "Ailyn";
+            yield "Van";
+            yield "Willem";
+        }
+
+        const names = createName();
+        for (const name of names) {
+            console.info(name);
+        }
+
+        //function generator kompleks
+        function* buatGanjil(value) {
+            for (let i = 1; i <= value; i++) {
+                if (i % 2 ===1) {
+                    yield i;
+                }
+            }
+        }
+
+        const numbers = buatGanjil(100);
+        for (const angka of numbers) {
+            console.info(numbers);
+        }
+        
+        //lazy generator
+        function* buatGanjil(value) {
+            const result = []
+            for (let i = 1; i <= value; i++) {
+                if (i % 2 ===1) {
+                    console.info(`perulangan ke ${i}`);
+                    yield i;
+                }
+            }
+            return result;
+        }
+        
+
+        const angkaGanjil = buatGanjil(100);
+        console.info(angkaGanjil.next().value);
+        console.info(angkaGanjil.next().value);
+        console.info(angkaGanjil.next().value);
+
+    </script>
+</body>
+</html>
+
+<!--function generator adlh function yg d gunakan untk membuat data generator,
+generator adlh data ygg bs d interasi seperti array. untk membuat function generator, kt perlu gnkan tanda *(bintang) setelah kata function
+dn untk mengembalikan data d tiap iterasi, kita gunakan kata kunci yield diikuti datany-->
+
+<!--generator itu interible tdk bs d akses secara menggunakan index.
+generator itu sifatny lazy artnya jk data blm kita ambil dr generator maka yield selanjutny tdk d eksekusi -->

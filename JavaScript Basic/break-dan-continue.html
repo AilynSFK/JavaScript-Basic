@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break Dan Continue</title>
+</head>
+<body>
+    <script>
+        // break
+        let counter = 1;
+        while(true) {
+            document.writeln(`<p>perulangan ke ${counter}</p>`);
+            counter++;
+
+            if(counter > 10) {
+                break;  //jk dia tdk menemukan kata kunci break mk tdk pernah berhenti perulangan ini
+        
+            }
+        }
+        
+document.writeln("</br>");
+
+        //continue
+        for (let i = 1; i <= 100; i++) {
+            if(i % 2 === 0) {  //yg masuk bilangan ganjil yg genap d continue
+                continue;
+            }    
+            document.writeln(`<p>perulangan ganjil ${i} </p>`);
+        }   
+     </script>
+</body>
+</html>
+
+<!--break d gunakan menghentikan case dlm switch, sm dngn pada perulangan break juga d gunakan untk  menghentikan seluruh perulangan 
+namun berbeda dngn continue, continue d gunakan untk menghentikan perulanagn saat ini lalu melanjutkan ke perulangan selanjtny-->

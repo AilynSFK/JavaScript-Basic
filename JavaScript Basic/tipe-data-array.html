@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipe Data Array</title>
+</head>
+<body>
+    <script>
+        let arrayKosong = [];  //arrray kosong
+
+        let arrayNama = ["philipe", "Francis", "Jhon"];  //array ada isiny
+
+        // menambah array
+        const names = [];
+        names.push("Philipe");
+        names.push("Francis", "Jhon");
+        names.push("Jhon", "Doe", "hendrijk");
+
+        console.table(names);
+
+        //operasi d array
+
+        console.info(names[0]);
+        console.info(names[1]);
+        console.info(names[2]);
+
+        names[0] = "Ben";
+        names[1] = "Jean";
+        names[2] = "Donver";
+
+        console.table(names);
+        console.info(names.length)
+
+        delete names[3];  //di pake klo mau hapus nomorny, nomorny tdk akan d masukan
+
+        console.table(names);
+
+
+    </script>
+</body>
+</html>
+
+<!--array memiliki sifat dinamis artinya datany bisa bertambah dngn sendirinya saat kt memasukan data k dalam array,
+cara kerja array setiap data d simpan berurut semua data d mulai dari 0,1,3 strsny setiap d tambah data otomatis data akan d simpan d urutan akhir
+urutan array d sebut index-->
+
+<!--Operasi di array :
+array.push(value) menambah data ke array
+array.length untk mndptkan panjang array
+array[index] mendpt data d posisi index
+array[index] = value mengubah data d posisi index
+delete array[index] menghapus data d posisi index, namun index tdk bergeser-->
+
+<!--tdk ada batasan data d array, bs jg array masukin k array-->

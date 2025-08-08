@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closure</title>
+</head>
+<body>
+    <script>
+        function createAdder(value) {
+            const owner = "Ailyn";
+
+            function add(param) {
+                console.info(owner);
+                return value + param;
+            }
+
+            return add;
+        }
+
+        const addTwo = createAdder(2); //saat kt bkn ini seakan akan kita buat cnth yg d bawah
+     /*   functionaddTwo(param) {
+            console.info(Ailyn);
+            return 2 + param;*/
+        console.info(addTwo(10));
+        console.info(addTwo(20));
+
+    </script>
+</body>
+</html>
+ 
+<!--closure adlh kombinasi function dn bundel referensi k data d sekitarny
+dngn kemampuan ini kt bisa membuat sebuah function d local scope dn referensi ke data d sekitar local scope tersebut, keluar scopeny-->

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Default Parameter</title>
+</head>
+<body>
+    <script>
+        function register(name, gender = "UNKNOWN") {
+            console.info(name);   
+            console.info(gender);              //console info bisa d ganti console log
+        }
+
+        register();
+        register("Ailyn");
+        register("Ailyn", "Undefined");
+        
+    </script>
+</body>
+</html>
+
+<!--parameter bs d beri default value artinya jk ketika kita tdk mengirim data ke parameter
+atau kita mengirim data undefined maka  secara otomatis akan di isi dengan nilai default ya-->

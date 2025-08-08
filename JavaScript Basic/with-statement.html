@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>With statement</title>
+</head>
+<body>
+    <script>
+        //tanpa with statement
+        const person = {
+            firstName: "Ailyn",
+            middleNAme: "Van",
+            lastName: "Willem"
+        };
+
+        console.info(person.firstName);
+        console.info(person.middleNAme);
+        console.info(person.lastName);
+
+        //dngn with statement
+        const person2 = {
+            firstName: "Ailyn",
+            middleNAme: "Van",
+            lastName: "Willem"
+        };
+        
+        with (person2) {
+        console.info(firstName);  //jd tdk wjb menyebutkan personny, tp tdk boleh d rekomendasi
+        console.info(middleNAme);
+        console.info(lastName);
+        };
+
+    </script>
+</body>
+</html>
+
+<!--menggunakan with statement kt bisa mengakses property dlm sebuah data tanpa harus menyebut datanya -->

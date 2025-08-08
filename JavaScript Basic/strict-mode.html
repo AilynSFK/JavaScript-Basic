@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strict Mode</title>
+</head>
+<body>
+    <script>
+        function useStrictMode() {
+            `use strict`
+            const person = {
+                firstName: "Ailyn"
+            };
+
+            with (person) {
+                console.info(firstName);
+            }
+        };
+
+        useStrictMode();
+    </script>
+</body>
+</html>
+
+<!--secara default kode program berjalan dlm mode tdk strict atau istilahnya sloppy mode.
+untk menjalankan ny kita bs menambah "use strict" pd baris awal fil js atau bs jg d tambahkan d awal function-->
+
+<!--kalau mau aman pake js bs pake strict mode biar errornya keliatan-->

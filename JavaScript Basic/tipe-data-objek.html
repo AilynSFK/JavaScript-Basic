@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipe Data Objek</title>
+</head>
+<body>
+    <script>
+
+        // Membuat objek kosong
+        const orang = {};
+
+        // mengubah property d objek
+        orang["nama"] = "Johan Felix";
+        orang["alamat"] = "australia";
+        orang["umur"] = 20;
+
+        //menghapus cnth
+        //delete orang["umur"];
+
+        console.table(orang);
+
+        //membuat objek dngn properties (pilihan ini lebih simpel)
+        const orang2 = {
+            nama: "Johan Felix",
+            alamat: "australia",
+            umur: 20
+        };
+
+        console.table(orang);
+
+//mengakses property objek
+
+        console.info(`Nama : ${orang.nama}`)
+        console.info(`Alamat : ${orang.alamat}`)
+        console.info(`Umur : ${orang.umur}`)
+
+    </script>
+</body>
+</html>
+
+<!--tipe data objek mirip dngn tipe data array yg membedakan adalah index pada tipe data objek bisa menggunakan string, index objek biasa d sebut attributes atau properties bkn index-->

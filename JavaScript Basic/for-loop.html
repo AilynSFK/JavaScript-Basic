@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Loop</title>
+</head>
+<body>
+    <script>
+        //perulangan tnpa henti
+        let counter = 1;
+        for(;counter <= 10;){   //tambhkan kondisi di tengah 
+            document.writeln(`<p>perulangan ke ${counter}</p>`);
+            counter++;
+        }
+
+    document.writeln("</br>");
+
+        //perulangan dngn init statement
+        for (let counter = 1; counter <= 20;) {
+            document.writeln(`<p>perulangan ke ${counter}</p>`);
+            counter++;
+        }
+
+    document.writeln("</br>");
+
+        //perulangan dengan post statement
+        for (let counter =1; counter <= 30; counter++) {
+            document.writeln(`<p>perulangan ke${counter}</p>`)
+        }
+
+    </script>
+</body>
+</html>
+
+<!--for adlh salh satu kata kunci yg bs d gunakan untk melakukan perulangan
+blok kode yg terdpt d dlm for akan selalu d ulangi selama kondisi for terpenuhi-->
+
+<!--sintak perulangan for
+for(init statement;kondisi;post statement){
+//block perulangan
+}-->
+
+<!--init statement hny di eksekusi sekali d awal sebmlm perulangn
+kondisi akn d lakukan pengcekan. jk true perulangan akan d lakukan maka false perulangan akan berhenti
+post statement hny di eksekusi setelah setiap d akhir perulangan
+init statement, kondisi dn post statement tdk wajib d isi jk kondsi tdk d isi berarti kondisi bernilai true-->
